@@ -1,0 +1,7 @@
+order_id,customer,amount,status,created_at
+1,Amy,19.99,paid,2026-02-01
+2,Ben,45.50,paid,2026-02-02
+3,Amy,,paid,2026-02-02
+4,Cara,12.00,refunded,2026-02-03
+5,Ben,105.00,paid,2026-02-05
+6,Amy,9.50,cancelled,2026-02-05
